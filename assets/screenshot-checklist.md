@@ -22,6 +22,7 @@ For Part 2, use device mode's Capture screenshot command. Also capture the toolb
 ## Captured
 
 - 1B: [data.json](screenshots/1b-json.jpg) and [JavaScript handler](screenshots/1b-javascript.jpg).
+- [Loaded live page](screenshots/loaded-site.jpg): browser capture of the care tip; the address bar is outside this capture.
 - Still needed for 1B: the live page after loading the care tip, with its github.io address visible.
 
 ## Short answers to complete from the captures
