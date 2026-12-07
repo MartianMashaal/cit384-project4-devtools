@@ -19,6 +19,11 @@ Use the live GitHub Pages URL in desktop Google Chrome. Save the captures under 
 
 For Part 2, use device mode's Capture screenshot command. Also capture the toolbar for 2A. Clear request blocking after 1G.
 
+## Captured
+
+- 1B: [data.json](screenshots/1b-json.jpg) and [JavaScript handler](screenshots/1b-javascript.jpg).
+- Still needed for 1B: the live page after loading the care tip, with its github.io address visible.
+
 ## Short answers to complete from the captures
 
 - 1C: Other domains and what they load, or "none."
