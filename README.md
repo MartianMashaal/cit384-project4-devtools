@@ -13,7 +13,9 @@ The updated page uses a 90% width wrapper capped at 960px and a general responsi
 
 ## Documentation
 
-The code is ready for the Network, device-mode, and Lighthouse exercises. The submission report is pending the Chrome screenshots listed in [assets/screenshot-checklist.md](assets/screenshot-checklist.md).
+[Project 4 report (PDF)](assets/project4-report.pdf)
+
+The report contains the Network screenshots and observations captured for this project.
 
 ## Files
 
